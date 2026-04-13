@@ -6,7 +6,7 @@
 - Handling noise with morphological operations
 - Building interactive computer vision applications
 
-# 🎨 Live Webcam Drawing using OpenCV
+# Live Webcam Drawing using OpenCV
 
 This project allows drawing in the air using colored objects detected via webcam.
 
