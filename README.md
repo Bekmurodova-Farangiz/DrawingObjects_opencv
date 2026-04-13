@@ -1,3 +1,11 @@
+## What I Learned
+
+- Real-time video processing with OpenCV
+- HSV color space and masking
+- Contour detection and object tracking
+- Handling noise with morphological operations
+- Building interactive computer vision applications
+
 # 🎨 Live Webcam Drawing using OpenCV
 
 This project allows drawing in the air using colored objects detected via webcam.
